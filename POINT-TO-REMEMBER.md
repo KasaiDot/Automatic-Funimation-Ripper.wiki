@@ -1,0 +1,1 @@
+This script currently works only for people in US, or in other terms, for only US IPs only. Why you ask? because if you are a person residing outside of USA, cloudflare activates and asks you for a captcha and right now, I don't know how to fetch, solve and send the image captcha via python, or whatever. If you do, then please feel free to develope this thing!
